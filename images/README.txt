@@ -1,0 +1,1 @@
+The logo files are local SVG assets. Wedding photographs currently load from Unsplash image URLs in index.html and style.css, so an internet connection is needed to display them. Replace those URLs with your own licensed images when customizing the site.
